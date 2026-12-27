@@ -80,7 +80,10 @@ export const site = {
     /** Heading shown above the education list. */
     educationHeading: 'Education',
     /** Areas of interest shown on the homepage. */
-    interests: ['Functional Materials & Biosensing Interfaces', ' Point-of-Care (POCT) Diagnostics & Microfluidics', ' Bioelectronics & Smart Therapeutic Devices', ' Low-Noise Instrumentation & Edge-AI Laboratory Automation'],
+    interests: ['Functional Materials & Biosensing Interfaces', 
+                'Point-of-Care (POCT) Diagnostics & Microfluidics', 
+                'Bioelectronics & Smart Therapeutic Devices', 
+                'Low-Noise Instrumentation & Edge-AI Laboratory Automation'],
     /** Education entries shown on the homepage. */
     education: [
       {
