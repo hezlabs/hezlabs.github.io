@@ -1,8 +1,8 @@
 ---
-title: 
-description: 
+title: title
+description: description
 importance: 6
-category: 
+category: category
 img: /assets/img/10.jpg
 ---
 
