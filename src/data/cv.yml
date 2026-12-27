@@ -1,0 +1,115 @@
+# RenderCV YAML format — https://docs.rendercv.com/
+# Used by the CV page when site.cv.format is 'rendercv'.
+
+cv:
+  name: He Zhang
+  location: China
+  # email: he.zhang.tech@gmail.com
+  email: he.zhang.tech@gmail.com
+  # phone: tel:+1-000-000-0000
+  # website: https://example.github.io
+  website: https://www.hezhang.org
+  summary: Cross-disciplinary research engineer with an MSc in Organic Chemistry, a BEng in Applied Chemistry, 10 peer-reviewed publications (five as first author, 270+ citations), and over a decade of experience in embedded systems and instrumentation R&D. Combines research expertise in electrochemical biosensing and synthetic organic chemistry with hands-on capabilities in multilayer PCB design, low-noise analog signal conditioning, sensor acquisition, embedded firmware, and computer vision. Experienced in founding and leading R&D ventures, with a focus on developing integrated instrumentation for bioelectronics, laboratory automation, and portable diagnostics.
+
+  sections:
+    education:
+      - institution: Liaocheng University
+        area: Organic Chemistry
+        degree: Master of Science
+        start_date: 2011-09
+        end_date: 2014-06
+        # highlights:
+        #   - 'Thesis: "A New Determination of Molecular Dimensions"'
+        #   - 'Supervisor: Alfred Kleiner'
+
+      - institution: Liaocheng University
+        area: Applied Chemistry
+        degree: Bachelor of Engineering
+        start_date: 2007-9
+        end_date: 2011-06
+
+    experience:
+      - company: Shengdaibao Biotechnology Co., Ltd.
+        position: Founder & Interdisciplinary R&D Lead (Biotech & AI Hardware)
+        location: Qingdao, China
+        start_date: 2025-06
+        end_date: 2026-10
+        highlights:
+          - · Spearheaded interdisciplinary product R&D combining biochemical/molecular formulation workflows with custom AI-enabled sensing hardware
+          - · Deployed edge-AI computer vision and automated monitoring pipelines on embedded platforms with custom software interfaces to achieve objective, quantitative experimental data capture
+         
+      - company: Qingdao Songqiao Electronic Technology Co., Ltd.
+        position: Founder & Lead Embedded Systems Engineer
+        location: Qingdao, China
+        start_date: 2020-11
+        end_date: 2024-04
+        highlights:
+          - · Founded and led embedded hardware/software development for standalone electronic devices, integrating real-time sensor interfacing, analog signal acquisition, and industrial communication protocols
+          - · Developed Python/PyQt6 desktop applications for device configuration, automated test execution, real-time data acquisition, and visualization
+
+      - company: Independent Hardware Consultant & Electronics R&D Firms
+        position: Hardware Engineer (PCB & Circuit Design)
+        location: Qingdao, China 
+        start_date: 2014-06
+        end_date: 2020-10
+        highlights:
+          - · Engineered multi-layer PCB layouts, analog/digital circuits, and power management systems from schematic capture to production readiness for both corporate R&D teams and independent client projects
+          - · Optimized low-noise signal conditioning and hardware reliability for custom electronic instrumentation and prototyping platforms
+
+# content from papers.bib selected paper
+    publications:
+    
+      # - title: ''
+      #   authors:
+      #     - 
+      #   doi: 
+      #   date: 
+      #   journal: 
+
+
+    awards:
+      - name: Career Essentials in Generative AI
+        date: '2024-03-09'
+        issuer: Microsoft and LinkedIn
+
+      - name: Outstanding Master's Thesis (Class of 2014)
+        date: '2014-06-30'
+        issuer: Liaocheng University
+        
+      - name: Third Prize, Science and Technology Innovation Achievement Award (Science Group)
+        date: '2014-06-23'
+        issuer: Liaocheng University
+
+      - name: Excellence Award, 2nd Wiley Online Library Outstanding Article Recommendation Contest
+        date: '2014-05' 
+        issuer: Wiley Online Library
+
+      - name: Advanced Individual Award
+        date: '2010-11-10'
+        issuer: Liaocheng University
+
+      - name: First Prize (Professional Group), 2nd Esports Competition
+        date: '2009-04-21'
+        issuer: Liaocheng University 
+
+      - name: Third Prize, 3rd Experimental Operation Skills Competition
+        date: '2009-04'
+        issuer: Liaocheng University 
+
+    skills:
+    - label: Chemistry & Biosensing
+      details: Organic Synthesis, Conductive Polymers, Electrochemical Sensing, Surface Functionalization, Analytical Characterization
+    - label: Hardware & Analog Electronics
+      details: Multilayer PCB Design, Low-Noise Analog Signal Conditioning, Passive Filtering, Precision Sensor Acquisition, Power Management
+    - label: Embedded Systems & Software
+      details: Embedded Firmware, RK3588, Edge-AI Computer Vision (OpenCV), Python, PyQt6, Automated Data Acquisition
+    # - label: Languages
+    #   details: Chinese (native), English (proficient / PTE [如已考可填分数])
+
+    # interests:
+    #   - label: Music
+    #     details: Violin, Mozart, Bach
+    #   - label: Philosophy
+    #     details: Spinoza, Mach, Kant
+    #   - label: Sailing
+    #     details: Long Island Sound, Swiss lakes
